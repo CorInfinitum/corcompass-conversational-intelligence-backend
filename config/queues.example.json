@@ -1,0 +1,12 @@
+{
+  "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxx_staging": {
+    "enabledQueues": [
+      "WQxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    ]
+  },
+  "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxx_prod": {
+    "enabledQueues": [
+      "WQyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ACe981dae4f716a162dedcb0a1d3a2c168": {
+    "enabledQueues": [
+      "WQ14877fa8c78659887b3347549cc11903",
+      "WQ6deaa6e4668bce50cad26fd51d3ed59a"
+    ]
+  },
+  "AC0cd8da3288228e92c986fd69338e6b57": {
+    "enabledQueues": [
+      "WQ6c520c6ac83263bfb1d2b04e55582f40"
+    ]
+  }
+}
